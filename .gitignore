@@ -1,0 +1,27 @@
+# Scraped data output
+output/*.json
+output/*.jsonl
+output/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Anaconda
+.conda/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scrapy
+.scrapy/

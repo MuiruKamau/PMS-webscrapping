@@ -1,0 +1,10 @@
+name: pms-scraper
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - scrapy>=2.11
+  - pip
+  - pip:
+      - itemadapter>=0.8
